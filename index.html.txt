@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Générateur d'Avatar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Générateur d'Avatar</h1>
+    
+    <div class="avatar-container">
+        <svg id="avatar" width="200" height="200" viewBox="0 0 200 200">
+            <!-- Base du visage -->
+            <circle id="face" cx="100" cy="100" r="80" fill="#F5CBA7"/>
+            
+            <!-- Cheveux -->
+            <g id="hair">
+                <rect x="40" y="20" width="120" height="60" fill="#000"/>
+            </g>
+            
+            <!-- Yeux -->
+            <circle id="eye-left" cx="70" cy="90" r="10" fill="#000"/>
+            <circle id="eye-right" cx="130" cy="90" r="10" fill="#000"/>
+            
+            <!-- Bouche -->
+            <rect id="mouth" x="80" y="140" width="40" height="10" fill="#E74C3C"/>
+        </svg>
+    </div>
+
+    <div class="controls">
+        <label for="skin-color">Couleur de peau:</label>
+        <input type="color" id="skin-color" value="#F5CBA7">
+
+        <label for="hair-color">Couleur cheveux:</label>
+        <input type="color" id="hair-color" value="#000000">
+
+        <label for="eye-color">Couleur yeux:</label>
+        <input type="color" id="eye-color" value="#000000">
+
+        <button id="random-btn">Aléatoire</button>
+        <button id="download-btn">Télécharger PNG</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

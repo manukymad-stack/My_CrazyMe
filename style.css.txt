@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    color: #333;
+}
+
+.avatar-container {
+    margin: 20px auto;
+    width: 200px;
+    height: 200px;
+    background-color: #fff;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+.controls label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+button {
+    margin: 10px 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
